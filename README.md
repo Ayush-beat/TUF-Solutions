@@ -6,17 +6,18 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 1 | 0 | 0 | `2026-12-23` |
+| **2** | 1 | 1 | 0 | `2026-12-24` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
+| 0001 | [101. Reverse a number](./DSA/General/reverse-a-number) | [CPP](./DSA/General/reverse-a-number/solution.cpp) | 🟡 Medium | `General` | `2026-12-24` |
+| 0002 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
 
 ---
 
