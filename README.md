@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 1 | 2 | 0 | `2026-12-25` |
+| **4** | 1 | 3 | 0 | `2026-12-26` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [CPP](./DSA/General/factorial-of-a-given-number-i/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-25` |
 | 0002 | [101. Reverse a number](./DSA/General/reverse-a-number) | [CPP](./DSA/General/reverse-a-number/solution.cpp) | 🟡 Medium | `General` | `2026-12-24` |
-| 0003 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
+| 0003 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [CPP](./DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
+| 0004 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
 
 ---
 
