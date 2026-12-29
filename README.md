@@ -6,22 +6,23 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **6** | 1 | 5 | 0 | `2026-12-28` |
+| **7** | 1 | 6 | 0 | `2026-12-29` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (6)
+### DSA (7)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [CPP](./DSA/General/check-if-the-number-if-armstrong/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0002 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [CPP](./DSA/General/factorial-of-a-given-number-i/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-25` |
-| 0003 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [CPP](./DSA/Strings/palindrome-number/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-28` |
-| 0004 | [101. Reverse a number](./DSA/General/reverse-a-number) | [CPP](./DSA/General/reverse-a-number/solution.cpp) | 🟡 Medium | `General` | `2026-12-24` |
-| 0005 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [CPP](./DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
-| 0006 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
+| 0001 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [CPP](./DSA/General/check-for-perfect-number/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-29` |
+| 0002 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [CPP](./DSA/General/check-if-the-number-if-armstrong/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
+| 0003 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [CPP](./DSA/General/factorial-of-a-given-number-i/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-25` |
+| 0004 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [CPP](./DSA/Strings/palindrome-number/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-28` |
+| 0005 | [101. Reverse a number](./DSA/General/reverse-a-number) | [CPP](./DSA/General/reverse-a-number/solution.cpp) | 🟡 Medium | `General` | `2026-12-24` |
+| 0006 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [CPP](./DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
+| 0007 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
 
 ---
 
