@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **13** | 1 | 12 | 0 | `2026-12-31` |
+| **14** | 1 | 13 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (13)
+### DSA (14)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -28,7 +28,8 @@
 | 0010 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [CPP](./DSA/Strings/palindrome-number/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-28` |
 | 0011 | [101. Reverse a number](./DSA/General/reverse-a-number) | [CPP](./DSA/General/reverse-a-number/solution.cpp) | 🟡 Medium | `General` | `2026-12-24` |
 | 0012 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [CPP](./DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
-| 0013 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
+| 0013 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0014 | [Sum Till N - II](./DSA/General/sum-till-n-ii) | [CPP](./DSA/General/sum-till-n-ii/solution.cpp) | 🟢 Easy | `General` | `2026-12-23` |
 
 ---
 
